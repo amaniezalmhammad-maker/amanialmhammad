@@ -1,0 +1,154 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My First Page1</title>
+    <style>
+        section {
+            color: green;
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+
+        }
+        input , select{
+            font-size: 15px;
+            padding: 5px;
+            margin: 6px;
+            border-radius: 5px;
+           
+        }
+        input {
+            font-size: 15px;
+            padding: 5px;
+            margin: 6px;
+            border-radius: 5px;
+             text-align: center;
+        }
+        nav{
+            background-color: blueviolet;
+            
+             
+        }
+        nav img{
+            size: 50cm;
+
+        }
+        nav ul{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            list-style-type: none;
+            color: #3d153b;
+        }
+        li{
+            color: blanchedalmond;
+            margin-left: 15px;
+        }
+
+    </style>
+  </head>
+  <body>
+    <!-- sortcuts
+    1- multi line select: alt+ctrl+arrow
+    2- Move row one line up/down alt + arrow up/down
+    
+    
+    -->
+    <h1>welcome to book your name</h1>
+    <header id="head">
+        <nav>
+            
+            <img src="imgs/img2.jpg" />
+            <ul>
+                
+                <li><a target="_blank" href="home.html">Home</a></li>
+                <li><a target="_blank" href="booklng.html">booking</a></li>
+                <li><a target="_blank" href="ContactUs.html">contactUs</a></li>
+                <li><a target="_blank" href="aboutus.html">About</a></li>
+            </ul>
+        </nav>
+
+    </header>
+     <section id="hero">
+
+     
+    <h1>welcome to <mark>booking system</mark></h1>
+    <p>
+        Enjoy our hotel <strong><i>with</i></strong>
+        reserve remotely
+    </p>
+    <img src="imgs/img2.jpg">
+    </section>
+
+    <section id="booking">
+        <div>
+            <h2>Book your Room</h2>
+            <summary>enjoy your staying with us</summary>
+    <label> your name:</label>
+    <input type="text" />
+    <br />
+    <br />
+    <label> county:</label>
+    <select>
+      <option>select ..</option>
+      <option>Suadi Arabia</option>
+      <option>Unitied States</option>
+      <option>Germany</option>
+      <option>Qatar</option>
+      <option>Turkey</option>
+    </select>
+    <br />
+    <br />
+    </div>
+    </section>
+    <label> arrival date:</label>
+    <input type="date" />
+    <br />
+    
+    <label> departure date:</label>
+    <input type="date" />
+    
+    <br />
+    <br />
+
+    <label>Select Room Type:</label>
+    <br />
+    <label> Sigle Room:</label>
+    <input type="radio" name="roomt"  />
+    <br />
+    <label> Double room:</label>
+    <input type="radio" name="roomt"  />
+    <br />
+    <label> sweet:</label>
+    <input type="radio" name="roomt"  />
+    <br />
+    <br />
+    <label>Select Service Type:</label>
+    <br />
+    <label> Sigle Service:</label>
+    <input type="checkbox"  />
+    <br />
+    <label> Double room:</label>
+    <input type="checkbox"  />
+    <br />
+    <label> sweet:</label>
+    <input type="checkbox"  />
+    <br />
+    <input type="submit"/>
+    <footer>
+        <div>
+            <label >Name</label>
+            <input type="text" placeholder="your name">
+            <label >message</label>
+        </div>
+        <img src="imgs/img1.jpg">
+        <p>all right reserved</p>
+    </footer>
+  </body>
+</html>
+
+
+
